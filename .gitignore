@@ -1,0 +1,21 @@
+# Go binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+/server
+/stop
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Lock files
+*.lock
+
+# Release archives
+release/
